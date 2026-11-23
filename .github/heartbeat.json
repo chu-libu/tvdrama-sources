@@ -1,12 +1,14 @@
 {
-  "last_run": "2026-11-16T18:44:11+08:00",
+  "last_run": "2026-11-23T19:55:42+08:00",
   "exported": true,
   "existing": 92,
   "candidates": 128,
-  "alive": 89,
-  "kept": 92,
-  "new_added": 0,
-  "dropped_this_run": [],
+  "alive": 87,
+  "kept": 91,
+  "new_added": -1,
+  "dropped_this_run": [
+    "http://cj.10010888.xyz/api.php/provide/vod/"
+  ],
   "guard_floor": 46,
   "files_ok": 38,
   "files_fail": 7,

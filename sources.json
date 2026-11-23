@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16T18:44:11+08:00",
+  "updated": "2026-11-23T19:55:42+08:00",
   "sources": [
     {
       "url": "http://91md.me/api.php/provide/vod/"
@@ -27,9 +27,6 @@
     },
     {
       "url": "http://caiji.kuaichezy.org/api.php/provide/vod/"
-    },
-    {
-      "url": "http://cj.10010888.xyz/api.php/provide/vod/"
     },
     {
       "url": "http://cj.ffzyapi.com/api.php/provide/vod/"
