@@ -1,11 +1,14 @@
 {
-  "updated": "2026-11-30T21:02:34+08:00",
+  "updated": "2026-12-07T20:48:14+08:00",
   "sources": [
     {
       "url": "http://91md.me/api.php/provide/vod/"
     },
     {
       "url": "http://api.11bat.com/api.php/provide/vod/"
+    },
+    {
+      "url": "http://api.dyttcj.com/api.php/provide/vod/"
     },
     {
       "url": "http://api.guangsuapi.com/api.php/provide/vod/"
@@ -123,9 +126,6 @@
     },
     {
       "url": "https://api.souavzy.vip/api.php/provide/vod/"
-    },
-    {
-      "url": "https://api.souavzyw.net/api.php/provide/vod/"
     },
     {
       "url": "https://api.ukuapi88.com/api.php/provide/vod/"
