@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:48:14+08:00",
+  "updated": "2026-12-15T02:41:16+08:00",
   "sources": [
     {
       "url": "http://91md.me/api.php/provide/vod/"
@@ -63,6 +63,9 @@
     },
     {
       "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8/"
+    },
+    {
+      "url": "http://lzzyapi.com/api.php/provide/vod/"
     },
     {
       "url": "http://madouse.la/api.php/provide/vod/"
